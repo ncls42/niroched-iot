@@ -17,6 +17,6 @@ spec:
     spec:
       containers:
         - name: wil-playground
-          image: ncls42/playground:v1
+          image: ncls42/playground:v2
           ports:
             - containerPort: 8888
